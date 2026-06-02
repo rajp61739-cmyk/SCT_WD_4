@@ -41,7 +41,7 @@ CSS3
 JavaScript (Vanilla JS)
 
 # 🌐 Live Project
-🌐 Live link: 
+🌐 Live link: https://rajp61739-cmyk.github.io/SCT_WD_4/
 
 👉 GitHub Repository:https://github.com/rajp61739-cmyk/SCT_WD_4
 
@@ -75,6 +75,6 @@ prince raj
 
 🔗 GitHub:https://github.com/rajp61739-cmyk/SCT_WD_4
 
-🌐 Live Project :
+🌐 Live Project :https://rajp61739-cmyk.github.io/SCT_WD_4/
 
 🌐 LinkedIn: https://www.linkedin.com/in/prince-raj-8b480b286?utm_source=share_via&utm_content=profile&utm_medium=member_android
