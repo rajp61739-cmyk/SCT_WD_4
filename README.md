@@ -43,7 +43,7 @@ JavaScript (Vanilla JS)
 # 🌐 Live Project
 🌐 Live link: 
 
-👉 GitHub Repository:
+👉 GitHub Repository:https://github.com/rajp61739-cmyk/SCT_WD_4
 
 # 📂 Project Structure
 SCT_WD_4
@@ -73,8 +73,8 @@ prince raj
 
 📧 Email:rajp61739@gmail.com
 
-🔗 GitHub:
+🔗 GitHub:https://github.com/rajp61739-cmyk/SCT_WD_4
 
 🌐 Live Project :
 
-🌐 LinkedIn: 
+🌐 LinkedIn: https://www.linkedin.com/in/prince-raj-8b480b286?utm_source=share_via&utm_content=profile&utm_medium=member_android
